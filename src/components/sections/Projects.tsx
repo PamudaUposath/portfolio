@@ -20,7 +20,7 @@ export const Projects: React.FC = () => {
   const getProjectTimestamp = (project: Project): number => {
     const dateStr = project.endDate || project.startDate || "";
     if (dateStr.toLowerCase() === "present") {
-      return new Date("2026-12-31").getTime();
+      return Number.MAX_SAFE_INTEGER; // Ongoing projects always sort as newest
     }
     const parsed = Date.parse(dateStr.length === 4 ? `Jan 1, ${dateStr}` : `1 ${dateStr}`);
     return isNaN(parsed) ? 0 : parsed;

@@ -13,7 +13,7 @@ interface SEOProps {
 
 export const SEO: React.FC<SEOProps> = ({
   title = "Pamuda - Portfolio",
-  description = siteConfig.tagline,
+  description = siteConfig.seoDescription,
   image = "/og-image.jpg", // You'll need to add this image to public folder
   url = "https://pamudauposath.github.io/portfolio/",
   type = "website",
@@ -23,7 +23,13 @@ export const SEO: React.FC<SEOProps> = ({
     "DevOps Engineer",
     "Site Reliability Engineering",
     "SRE",
-    "AWS Student Builder Group Leader",
+    "Former AWS Student Builder Group Leader",
+    "Founding AWS Student Builder Group Leader University of Jaffna",
+    "AWS Cloud Club Captain",
+    "AWS Certified Cloud Practitioner",
+    "Salesforce Certified Platform Foundations",
+    "Computer Science Undergraduate",
+    "IEEE Volunteer",
     "University of Jaffna",
     "Cloud Computing",
     "AWS",
@@ -90,10 +96,28 @@ export const SEO: React.FC<SEOProps> = ({
           name: siteConfig.name,
           url: url,
           image: fullImageUrl,
-          jobTitle: siteConfig.title,
+          jobTitle: siteConfig.title.replace(/\n/g, " | "),
           description: description,
+          affiliation: {
+            "@type": "CollegeOrUniversity",
+            name: "University of Jaffna",
+          },
+          hasCredential: [
+            {
+              "@type": "EducationalOccupationalCredential",
+              name: "AWS Certified Cloud Practitioner",
+              credentialCategory: "certification",
+              recognizedBy: { "@type": "Organization", name: "Amazon Web Services" },
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              name: "Salesforce Certified Platform Foundations",
+              credentialCategory: "certification",
+              recognizedBy: { "@type": "Organization", name: "Salesforce" },
+            },
+          ],
           email: siteConfig.email,
-          telephone: siteConfig.phone,
+          telephone: siteConfig.phone || undefined,
           address: {
             "@type": "PostalAddress",
             addressLocality: siteConfig.location,

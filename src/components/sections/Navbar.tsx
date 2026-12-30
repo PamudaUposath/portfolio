@@ -106,8 +106,8 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Menu */}
         <div
-          className={`xl:hidden overflow-hidden transition-all duration-300 ${
-            isMobileMenuOpen ? "max-h-96 mt-6" : "max-h-0"
+          className={`xl:hidden transition-all duration-300 ${
+            isMobileMenuOpen ? "max-h-[calc(100vh-7rem)] overflow-y-auto mt-6" : "max-h-0 overflow-hidden"
           }`}
         >
           <div className="flex flex-col gap-4 pb-4">

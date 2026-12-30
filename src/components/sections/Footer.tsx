@@ -232,7 +232,7 @@ export const Footer: React.FC = () => {
               )}
               {siteConfig.social.discord && (
                 <a
-                  href={siteConfig.social.discord}
+                  href={`https://discord.com/users/${siteConfig.social.discord}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-all hover:scale-110"
