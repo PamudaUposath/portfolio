@@ -60,7 +60,7 @@ export const educations: Education[] = [
     degree: "Diploma in",
     field: "English",
     startDate: "Jan 2019",
-    endDate: "Jun 2019",
+    endDate: "May 2019",
     description: "Completed Diploma in English language.",
     logo: "/education/esoft-metro-campus-colombo-sri-lanka.jpg"
   },
@@ -70,7 +70,7 @@ export const educations: Education[] = [
     degree: "GCE Advanced Level",
     field: "(Physical Science Stream)",
     startDate: "Jun 2019",
-    endDate: "Jan 2022",
+    endDate: "Feb 2022",
     grade: "2Bs and 1C (z-score: 1.1546)",
     description: "Completed Advanced Level studies in Combined Mathematics, Physics, and ICT, qualifying for university entrance in Computer Science.",
     activities: [
@@ -100,9 +100,9 @@ export const educations: Education[] = [
     startDate: "Oct 2023",
     endDate: "Present",
     grade: "Expected completion: 2027",
-    description: "Pursuing BSc in Computer Science with a strong focus on Cloud Computing, DevOps, Distributed Systems, Software Engineering, Reliability, and Microservices. 4th-year research topic: 'Empirical Evaluation of Microservice Failure Detection Using API Response Signals and Infrastructure Metrics', evaluating microservice failure detection using API response signals, infrastructure metrics, failure behaviour, and reliability-related observations.",
+    description: "Pursuing BSc in Computer Science with a strong focus on Cloud Computing, DevOps, Distributed Systems, Software Engineering, Reliability, and Microservices. My ongoing 4th-year research is an empirical investigation of how the choice of monitoring baseline affects microservice failure detection, comparing infrastructure metrics and service response signals using the RCAEval dataset and Isolation Forest.",
     activities: [
-      "AWS Student Builder Group Leader at University of Jaffna",
+      "Founding AWS Student Builder Group Leader (C4), Nov 2025 - Nov 2026",
       "IEEE Student Branch Executive Committee",
       "Gavel Club & University Badminton",
     ],

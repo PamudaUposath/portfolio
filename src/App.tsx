@@ -12,7 +12,7 @@ import {
   Contact,
   Footer,
 } from "./components/sections";
-import { ScrollToTop } from "./components/common";
+import { Portfolio3DButton, ScrollToTop } from "./components/common";
 import { SEO } from "./components/SEO";
 
 function App() {
@@ -39,6 +39,9 @@ function App() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Link to 3D Portfolio */}
+      <Portfolio3DButton />
 
       {/* Scroll to Top Button */}
       <ScrollToTop />

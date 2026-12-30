@@ -80,7 +80,7 @@ export const experiences: Experience[] = [
   {
     id: "5",
     role: "Software Developer Intern",
-    organization: "Adventa Technologies",
+    organization: "Adventa Technologies Pty Ltd",
     location: "Colombo, Western Province, Sri Lanka",
     startDate: "Jan 2023",
     endDate: "Jul 2023",
@@ -99,7 +99,7 @@ export const experiences: Experience[] = [
     organization: "IEEE Student Branch University of Jaffna",
     location: "Colombo, Sri Lanka",
     startDate: "Nov 2023",
-    endDate: "Jan 2024",
+    endDate: "Dec 2023",
     description: "Managed social media and public relations for IEEE Student Branch University of Jaffna.",
     highlights: [
       "Created promotional content for social media",
@@ -114,7 +114,7 @@ export const experiences: Experience[] = [
     role: "Industry Relations Coordinator",
     organization: "IEEE Student Branch University of Jaffna",
     location: "Jaffna, Northern Province, Sri Lanka",
-    startDate: "Feb 2024",
+    startDate: "Jun 2024",
     endDate: "Feb 2025",
     description: "Coordinated industry partnerships and collaborations for IEEE student activities.",
     highlights: [
@@ -130,7 +130,7 @@ export const experiences: Experience[] = [
     role: "Designer",
     organization: "IEEE Computer Society Student Branch Chapter - University of Jaffna",
     location: "Jaffna, Northern Province, Sri Lanka",
-    startDate: "Mar 2024",
+    startDate: "Jan 2024",
     endDate: "Feb 2025",
     description: "Designed visual content and brand assets for IEEE Computer Society chapter events and promotions (2024/25).",
     highlights: [
@@ -146,7 +146,7 @@ export const experiences: Experience[] = [
     role: "Treasurer",
     organization: "IEEE Computational Intelligence Society Student Branch Chapter - University of Jaffna",
     location: "Jaffna, Northern Province, Sri Lanka",
-    startDate: "Apr 2024",
+    startDate: "Jan 2024",
     endDate: "Feb 2025",
     description: "Managed financial operations for the IEEE Computational Intelligence Society (CIS) Student Branch Chapter during the 2024/25 term.",
     highlights: [
@@ -164,7 +164,7 @@ export const experiences: Experience[] = [
     location: "Sri Lanka (Remote)",
     startDate: "Oct 2024",
     endDate: "Apr 2025",
-    description: "40-hour-per-week team-based web application development internship focused on real-world experience and collaboration.",
+    description: "Contributed to the development of a digital logbook for the T2T programme at TRACE Sri Lanka in a team-based web application development internship.",
     highlights: [
       "Developed full-stack web applications using Next.js",
       "Worked with PostgreSQL and Docker",
@@ -252,22 +252,6 @@ export const experiences: Experience[] = [
     type: "leadership",
   },
   {
-    id: "17",
-    role: "AWS Student Builder Group Leader at University of Jaffna",
-    organization: "Amazon Web Services (AWS)",
-    location: "Jaffna, Sri Lanka",
-    startDate: "Nov 2025",
-    endDate: "Present",
-    description: "AWS Student Builder Group Leader at University of Jaffna. Originally started as the AWS Cloud Club Captain before the programme was rebranded to AWS Student Builder Groups. Organise technical sessions, workshops, hands-on cloud learning activities, certification guidance, and community initiatives.",
-    highlights: [
-      "AWS Student Builder Group Leader at University of Jaffna",
-      "Built and supported a vibrant student AWS community with more than 550 members",
-      "Organise hands-on cloud learning activities, workshops, and technical sessions",
-      "Provide cloud certification guidance and facilitate access to AWS resources",
-    ],
-    type: "leadership",
-  },
-  {
     id: "19",
     role: "Volunteer",
     organization: "AWS Student Community Day Colombo 2026",
@@ -280,6 +264,22 @@ export const experiences: Experience[] = [
       "Assisted in technical session setup and smooth operations",
     ],
     type: "volunteer",
+  },
+  {
+    id: "17",
+    role: "Founding AWS Student Builder Group Leader at University of Jaffna",
+    organization: "Amazon Web Services (AWS)",
+    location: "Jaffna, Sri Lanka",
+    startDate: "Nov 2025",
+    endDate: "Nov 2026",
+    description: "Founded and led the AWS student community at the University of Jaffna, first as AWS Cloud Club Captain from November 2025, then as AWS Student Builder Group Leader after the programme was rebranded in April 2026. Selected in Cohort 4 (C4) of the programme, as part of Sri Lanka's 3rd batch of AWS Cloud Club Captains. Organised technical sessions, workshops, hands-on cloud learning activities, certification guidance, and community initiatives.",
+    highlights: [
+      "First AWS Cloud Club Captain at the University of Jaffna, from Sri Lanka's 3rd batch",
+      "Built and supported a vibrant student AWS community with more than 550 members",
+      "Organised hands-on cloud learning activities, workshops, and technical sessions",
+      "Provided cloud certification guidance and facilitated access to AWS resources",
+    ],
+    type: "leadership",
   },
   {
     id: "20",
